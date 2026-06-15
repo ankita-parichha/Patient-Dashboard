@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patient Profile</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="sidebar patient-sidebar">
+
+<div class="logo">
+<img src="logo.png" alt="Logo">
+<h2>Patient Panel</h2>
+</div>
+
+<ul class="menu">
+<li><a href="patient-dashboard.html">🏠 Dashboard</a></li>
+<li><a href="patient-profile.html" class="active">👤 My Profile</a></li>
+<li><a href="my-appointments.html">📅 My Appointments</a></li>
+<li><a href="medical-history.html">📄 Medical History</a></li>
+<li><a href="prescriptions-patient.html">💊 Prescriptions</a></li>
+<li><a href="billing-patient.html">💳 Billing</a></li>
+<li><a href="index.html">🚪 Logout</a></li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="patient-navbar">
+<h1>👤 Patient Profile</h1>
+</div>
+
+<div class="profile-card">
+
+<h2>Personal Information</h2>
+
+<label>Patient Name</label>
+<input type="text" id="name" value="Rahul Kumar" readonly>
+
+<label>Patient ID</label>
+<input type="text" id="patientid" value="P001" readonly>
+
+<label>Age</label>
+<input type="text" id="age" value="25" readonly>
+
+<label>Gender</label>
+<input type="text" id="gender" value="Male" readonly>
+
+<label>Email</label>
+<input type="email" id="email" value="rahul@gmail.com" readonly>
+
+<label>Phone Number</label>
+<input type="text" id="phone" value="+91 9876543210" readonly>
+
+<label>Blood Group</label>
+<input type="text" id="blood" value="O+" readonly>
+
+<br><br>
+
+<button class="add-btn" onclick="editProfile()">
+✏️ Edit Profile
+</button>
+
+<button class="add-btn" id="saveBtn"
+onclick="saveProfile()"
+style="display:none;">
+💾 Save Profile
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function editProfile(){
+
+document.getElementById("name").readOnly = false;
+document.getElementById("age").readOnly = false;
+document.getElementById("gender").readOnly = false;
+document.getElementById("email").readOnly = false;
+document.getElementById("phone").readOnly = false;
+document.getElementById("blood").readOnly = false;
+
+document.getElementById("saveBtn").style.display = "inline-block";
+}
+
+function saveProfile(){
+
+alert("✅ Profile Updated Successfully!");
+
+document.getElementById("name").readOnly = true;
+document.getElementById("age").readOnly = true;
+document.getElementById("gender").readOnly = true;
+document.getElementById("email").readOnly = true;
+document.getElementById("phone").readOnly = true;
+document.getElementById("blood").readOnly = true;
+
+document.getElementById("saveBtn").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
